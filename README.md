@@ -20,7 +20,6 @@ This beta release strictly validates the device model, build ID, and `XrSystemUI
 | **Build Display ID** | `UML2.260301.001.I610UEU2AZF3` |
 | **`XrSystemUI.apk` SHA-256** | `0739dfbcd7c4df03cf3396b0c1f5101ce1e854af9eb20302600adbbef70a6532` |
 | **Module Version** | `0.1.0-beta.1` (`versionCode=10001`) |
-| **Author** | JINDESU |
 | **Module Path** | `/data/adb/modules/gxr_boundary_radius` |
 
 ---
