@@ -1,0 +1,11 @@
+.oplock/
+.watch/
+last-result.txt
+refresh.pending
+*.pending
+*.zip
+dist/
+.DS_Store
+Thumbs.db
+검토결과.md
+0.3.0-beta1-검증결과.md

@@ -1,0 +1,6 @@
+id=gxr_boundary_radius
+name=GXR Boundary Radius
+version=0.1.0-beta.1
+versionCode=10001
+author=JINDESU
+description=AZF3 runtime circular boundary radius. WebUI settings. No metamodule required.
